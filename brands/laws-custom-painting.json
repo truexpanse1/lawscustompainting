@@ -1,0 +1,119 @@
+{
+  "name": "Law's Custom Painting",
+  "slug": "laws-custom-painting",
+  "domain": "lawspainting.com",
+  "phone": "(530) 671-6763",
+  "phoneTel": "+15306716763",
+  "email": "jlaw@lawspainting.com",
+  "addressLine": "1000 Lincoln Rd, Ste H154",
+  "city": "Yuba City",
+  "state": "CA",
+  "zip": "95991",
+  "license": "CA Contractor License #669214",
+  "owner": "John Law",
+  "since": "1994",
+  "facebook": "https://www.facebook.com/LawsCustomPainting/",
+  "youtube": "https://www.youtube.com/@LawsCustomPainting",
+  "gtmId": "GTM-5CF85BDG",
+  "_comment": "replacements run in order; needles are plain-text matches (case-sensitive). Use HTML-encoded forms (e.g. &#x27; for apostrophe) where the source uses them.",
+  "replacements": [
+    ["Terra Paints&#x27;", "Law&#x27;s Custom Painting"],
+    ["Terra Paints'", "Law's Custom Painting"],
+    ["Terra Paints", "Law's Custom Painting"],
+    ["TERRA PAINTS", "LAW'S CUSTOM PAINTING"],
+    ["terra paints", "Law's Custom Painting"],
+    ["Terra Paint", "Law's Custom Painting"],
+    ["TERRA PAINT", "LAW'S CUSTOM PAINTING"],
+    ["terra paint", "Law's Custom Painting"],
+    ["TerraPaint", "LawsCustomPainting"],
+    ["terrapaint", "lawscustompainting"],
+    ["info@terrapaintstore.com", "jlaw@lawspainting.com"],
+    ["terrapaintstore.com", "lawspainting.com"],
+
+    ["Logitex - Service Details", "Service Details | Law's Custom Painting"],
+    ["Logitex", "Law's Custom Painting"],
+    ["LOGITEX", "LAW'S CUSTOM PAINTING"],
+    ["logitex", "Law's Custom Painting"],
+
+    ["tel:(888)1234567", "tel:+15306716763"],
+    ["(888) 123-4567", "(530) 671-6763"],
+    ["(888)1234567", "(530) 671-6763"],
+    ["+1 888-123-4567", "+1 (530) 671-6763"],
+    ["tel:805-466-2226", "tel:+15306716763"],
+    ["805-466-2226", "(530) 671-6763"],
+    ["tel:8054662226", "tel:+15306716763"],
+
+    ["Benjamin Moore Franchise", "Painting Contractor"],
+    ["Benjamin Moore Store", "Painting Contractor"],
+    ["Benjamin Moore Solutions for Every Project", "Painting Solutions for Every Project"],
+    ["Local Benjamin Moore Store", "Local Painting Contractor"],
+    ["Benjamin Moore Franchise Store", "Painting Contractor"],
+    ["Trusted Benjamin Moore Franchise", "Trusted Painting Contractor"],
+    ["your premier Benjamin Moore", "your trusted painting contractor"],
+    ["Benjamin Moore retail", "professional painting"],
+    ["Benjamin Moore products", "premium paint products"],
+    ["local Benjamin Moore store", "local trusted painter"],
+    ["trusted Benjamin Moore franchise", "trusted Yuba City painting team"],
+    ["Benjamin Moore franchise", "painting team"],
+    ["Benjamin Moore store", "painting team"],
+    ["Benjamin Moore primers", "premium primers"],
+    ["Benjamin Moore&#x27;s extensive color palette", "an extensive professional color palette"],
+    ["Benjamin Moore&#x27;s color matching technology, called ColorRead", "professional color-matching technology, called ColorRead"],
+    ["heard about Benjamin Moore&#x27;s color matching technology", "heard about advanced color matching technology"],
+    ["Benjamin Moore&#x27;s advanced color matching technology", "advanced color matching technology"],
+    ["Benjamin Moore", "Law's"],
+    ["(805) 466-2226", "(530) 671-6763"],
+    ["+18054662226", "+15306716763"],
+
+    ["About Law's Custom Painting - Your Trusted Benjamin Moore Franchise", "About Law's Custom Painting — Yuba City Painters Since 1994"],
+    ["Get in Touch with Your Local Benjamin Moore Store", "Free Estimates From Yuba City's Trusted Painter"],
+    ["Services - Law's Custom Painting: Benjamin Moore Solutions for Every Project", "Painting Services | Law's Custom Painting Yuba City"],
+    ["Law's Custom Painting Blog - Inspiration, Tips, and Trends for Your Home", "Painting Tips & News | Law's Custom Painting Yuba City"],
+
+    ["Your Premier Benjamin Moore Paint Store", "Yuba City's Trusted Painting Contractor Since 1994"],
+    ["premier destination for Benjamin Moore paints and supplies", "premier choice for residential and commercial painting in Yuba City"],
+    ["Welcome to Law's Custom Painting, your premier choice for residential and commercial painting in Yuba City", "Welcome to Law's Custom Painting — Yuba City's trusted painting contractor since 1994. Interior, exterior, cabinets, and commercial painting backed by a 30-year reputation for quality"],
+
+    ["Whether you're a seasoned pro or a DIY enthusiast, Law's Custom Painting has everything you need to paint", "Whether your home needs a fresh coat or your business needs a full repaint, Law's Custom Painting handles every project"],
+
+    ["Renew your cabinets with Law's Custom Painting&#x27; Benjamin Moore paints", "Renew your cabinets with Law's Custom Painting — premium finishes that look factory-new"],
+    ["Renew your cabinets with Law's Custom Painting' Benjamin Moore paints", "Renew your cabinets with Law's Custom Painting — premium finishes that look factory-new"],
+
+    ["Benjamin Moore paint store", "professional painting contractor"],
+    ["Benjamin Moore paint", "professional painting"]
+  ],
+  "metaByPage": {
+    "index.html": {
+      "title": "Law's Custom Painting | Yuba City Painters Since 1994",
+      "description": "Yuba City's trusted painting contractor since 1994. Interior, exterior, cabinet, and commercial painting by John Law. Free estimates, licensed CA #669214."
+    },
+    "about.html": {
+      "title": "About | Law's Custom Painting — 30 Years in Yuba City",
+      "description": "John Law has been painting Yuba City homes and businesses since 1994. Licensed CA #669214. Family-run, reputation built one wall at a time."
+    },
+    "blog.html": {
+      "title": "Painting Tips & News | Law's Custom Painting",
+      "description": "Painting advice, color tips, and project updates from Law's Custom Painting in Yuba City, CA."
+    },
+    "contact.html": {
+      "title": "Contact Us | Law's Custom Painting Yuba City",
+      "description": "Call (530) 671-6763 or request a free estimate. Law's Custom Painting serves Yuba City and surrounding areas."
+    },
+    "service.html": {
+      "title": "Painting Services | Law's Custom Painting Yuba City",
+      "description": "Interior painting, exterior painting, cabinets, doors and shelves, commercial painting. Licensed and insured."
+    },
+    "services/cabinets.html": {
+      "title": "Cabinet Painting & Refinishing | Law's Custom Painting",
+      "description": "Refinish your kitchen cabinets without replacing them. Professional cabinet painting in Yuba City by Law's Custom Painting."
+    },
+    "services/doors-and-shelves.html": {
+      "title": "Door & Shelf Painting | Law's Custom Painting Yuba City",
+      "description": "Crisp, durable finishes on doors, trim, and built-in shelving. Yuba City's trusted painter since 1994."
+    },
+    "services/interior-walls.html": {
+      "title": "Interior Wall Painting | Law's Custom Painting Yuba City",
+      "description": "Transform any room with professional interior painting. Color consultation, prep, and a flawless finish — every time."
+    }
+  }
+}
